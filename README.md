@@ -425,3 +425,18 @@ This is an educational simulation project. Sensor readings and irrigation decisi
 \*\*Student Project — IoT Smart Agriculture Monitoring System\*\*
 
 
+
+## Project Screenshots
+
+### 1. Streamlit Dashboard
+![Agriculture Monitoring Dashboard](screenshots/dashboard.png)
+
+### 2. Main Program Execution
+![Main Execution](screenshots/main_execution.png)
+
+### 3. Sensor Dataset
+![Sensor Dataset](screenshots/sensor_dataset.png)
+
+### 4. Agriculture Analysis Report
+![Agriculture Report](screenshots/agriculture_report.png)
+

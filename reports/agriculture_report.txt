@@ -1,0 +1,46 @@
+IOT SMART AGRICULTURE MONITORING SYSTEM
+=======================================================
+Report Generated: 2026-12-21 12:56:49.892809
+
+1. SENSOR DATA SUMMARY
+----------------------------------------
+Total Sensor Records: 100
+Average Soil Moisture: 47.91%
+Average Temperature: 29.96 C
+Average Humidity: 63.47%
+Average Light Intensity: 5420.34 lux
+
+2. FIELD CONDITION ANALYSIS
+----------------------------------------
+Field_Status
+Healthy            50
+Needs Attention    50
+
+3. IRRIGATION SUMMARY
+----------------------------------------
+Irrigation_Status
+MONITOR    39
+OFF        32
+ON         29
+Total Estimated Water Usage: 58.00 Liters
+
+4. AGRICULTURAL ALERT SUMMARY
+----------------------------------------
+Total Alerts: 65
+
+Alert Categories:
+Alert_Type
+LOW SOIL MOISTURE    29
+HIGH TEMPERATURE     27
+LOW HUMIDITY          9
+
+Alert Severity:
+Severity
+HIGH      56
+MEDIUM     9
+
+5. PROJECT CONCLUSION
+----------------------------------------
+The simulated IoT agriculture system successfully monitored environmental conditions, analysed sensor readings, generated irrigation decisions and detected agricultural risks.
+
+Note: All readings are simulated, not collected from physical IoT hardware.

@@ -1,0 +1,66 @@
+Timestamp,Alert_Type,Reading,Message,Severity
+2026-12-21 13:11:49.158825,LOW HUMIDITY,39.63,Humidity is below the normal range.,MEDIUM
+2026-12-21 13:56:49.158825,LOW SOIL MOISTURE,25.92,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 13:56:49.158825,HIGH TEMPERATURE,38.15,Temperature is too high.,HIGH
+2026-12-21 14:11:49.158825,LOW SOIL MOISTURE,25.92,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 14:11:49.158825,LOW HUMIDITY,35.51,Humidity is below the normal range.,MEDIUM
+2026-12-21 14:26:49.158825,LOW SOIL MOISTURE,19.07,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 14:41:49.158825,HIGH TEMPERATURE,35.11,Temperature is too high.,HIGH
+2026-12-21 14:56:49.158825,LOW HUMIDITY,35.28,Humidity is below the normal range.,MEDIUM
+2026-12-21 15:26:49.158825,LOW SOIL MOISTURE,16.44,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 15:56:49.158825,HIGH TEMPERATURE,38.59,Temperature is too high.,HIGH
+2026-12-21 16:11:49.158825,LOW SOIL MOISTURE,29.86,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 16:11:49.158825,HIGH TEMPERATURE,36.16,Temperature is too high.,HIGH
+2026-12-21 16:26:49.158825,LOW SOIL MOISTURE,27.73,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 16:41:49.158825,LOW SOIL MOISTURE,27.84,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 16:41:49.158825,HIGH TEMPERATURE,37.43,Temperature is too high.,HIGH
+2026-12-21 16:56:49.158825,HIGH TEMPERATURE,36.07,Temperature is too high.,HIGH
+2026-12-21 17:26:49.158825,HIGH TEMPERATURE,37.85,Temperature is too high.,HIGH
+2026-12-21 17:56:49.158825,HIGH TEMPERATURE,36.15,Temperature is too high.,HIGH
+2026-12-21 18:11:49.158825,LOW SOIL MOISTURE,24.76,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 18:11:49.158825,HIGH TEMPERATURE,37.92,Temperature is too high.,HIGH
+2026-12-21 19:26:49.158825,LOW SOIL MOISTURE,28.98,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 19:26:49.158825,HIGH TEMPERATURE,36.36,Temperature is too high.,HIGH
+2026-12-21 19:41:49.158825,HIGH TEMPERATURE,37.21,Temperature is too high.,HIGH
+2026-12-21 20:11:49.158825,LOW SOIL MOISTURE,18.25,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 20:41:49.158825,LOW SOIL MOISTURE,26.94,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 20:56:49.158825,LOW SOIL MOISTURE,19.55,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 21:26:49.158825,HIGH TEMPERATURE,38.86,Temperature is too high.,HIGH
+2026-12-21 22:11:49.158825,LOW SOIL MOISTURE,21.84,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 22:11:49.158825,LOW HUMIDITY,36.34,Humidity is below the normal range.,MEDIUM
+2026-12-21 22:41:49.158825,HIGH TEMPERATURE,39.44,Temperature is too high.,HIGH
+2026-12-21 22:56:49.158825,LOW SOIL MOISTURE,23.54,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 22:56:49.158825,HIGH TEMPERATURE,39.25,Temperature is too high.,HIGH
+2026-12-21 23:26:49.158825,LOW SOIL MOISTURE,17.41,Soil is dry. Irrigation recommended.,HIGH
+2026-12-21 23:56:49.158825,LOW HUMIDITY,35.85,Humidity is below the normal range.,MEDIUM
+2026-12-22 01:11:49.158825,LOW SOIL MOISTURE,27.94,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 01:26:49.158825,HIGH TEMPERATURE,38.17,Temperature is too high.,HIGH
+2026-12-22 02:26:49.158825,HIGH TEMPERATURE,39.71,Temperature is too high.,HIGH
+2026-12-22 02:56:49.158825,LOW SOIL MOISTURE,21.19,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 03:11:49.158825,LOW SOIL MOISTURE,28.72,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 03:11:49.158825,HIGH TEMPERATURE,35.23,Temperature is too high.,HIGH
+2026-12-22 03:26:49.158825,LOW SOIL MOISTURE,18.17,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 05:11:49.158825,HIGH TEMPERATURE,36.71,Temperature is too high.,HIGH
+2026-12-22 05:26:49.158825,LOW SOIL MOISTURE,24.86,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 05:56:49.158825,LOW SOIL MOISTURE,20.22,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 06:41:49.158825,LOW SOIL MOISTURE,28.91,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 06:56:49.158825,LOW SOIL MOISTURE,15.39,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 08:11:49.158825,LOW SOIL MOISTURE,20.18,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 08:26:49.158825,HIGH TEMPERATURE,38.73,Temperature is too high.,HIGH
+2026-12-22 08:41:49.158825,LOW SOIL MOISTURE,23.11,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 09:26:49.158825,HIGH TEMPERATURE,38.49,Temperature is too high.,HIGH
+2026-12-22 09:41:49.158825,LOW SOIL MOISTURE,19.45,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 09:41:49.158825,HIGH TEMPERATURE,37.55,Temperature is too high.,HIGH
+2026-12-22 10:11:49.158825,LOW HUMIDITY,36.98,Humidity is below the normal range.,MEDIUM
+2026-12-22 10:26:49.158825,HIGH TEMPERATURE,36.34,Temperature is too high.,HIGH
+2026-12-22 11:26:49.158825,LOW SOIL MOISTURE,23.37,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 11:26:49.158825,LOW HUMIDITY,36.68,Humidity is below the normal range.,MEDIUM
+2026-12-22 11:41:49.158825,HIGH TEMPERATURE,37.94,Temperature is too high.,HIGH
+2026-12-22 11:41:49.158825,LOW HUMIDITY,37.05,Humidity is below the normal range.,MEDIUM
+2026-12-22 11:56:49.158825,HIGH TEMPERATURE,38.01,Temperature is too high.,HIGH
+2026-12-22 13:11:49.158825,HIGH TEMPERATURE,37.94,Temperature is too high.,HIGH
+2026-12-22 13:26:49.158825,LOW SOIL MOISTURE,16.78,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 13:26:49.158825,HIGH TEMPERATURE,37.74,Temperature is too high.,HIGH
+2026-12-22 13:41:49.158825,LOW SOIL MOISTURE,22.55,Soil is dry. Irrigation recommended.,HIGH
+2026-12-22 13:41:49.158825,HIGH TEMPERATURE,35.6,Temperature is too high.,HIGH
+2026-12-22 13:41:49.158825,LOW HUMIDITY,39.69,Humidity is below the normal range.,MEDIUM
